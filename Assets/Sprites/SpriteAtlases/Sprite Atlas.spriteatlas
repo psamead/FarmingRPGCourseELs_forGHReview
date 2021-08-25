@@ -40,6 +40,8 @@ SpriteAtlas:
       allowAlphaSplitting: 0
       enableRotation: 0
       enableTightPacking: 0
+      enableAlphaDilation: 0
+    secondaryTextureSettings: {}
     variantMultiplier: 1
     packables:
     - {fileID: 102900000, guid: 6bdd76ca5385dfb4fada6b8f6fb5d113, type: 3}
@@ -52,8 +54,9 @@ SpriteAtlas:
     - {fileID: 102900000, guid: 76b67f58cf2a792438dacf663689a3c0, type: 3}
     - {fileID: 102900000, guid: 0192443a29c27e747a3eb28596eddb21, type: 3}
     - {fileID: 102900000, guid: 15ae8b62ae9660f4f87a9f2d47eacc97, type: 3}
-    totalSpriteSurfaceArea: 338750
     bindAsDefault: 1
+    isAtlasV2: 0
+    cachedData: {fileID: 0}
   m_MasterAtlas: {fileID: 0}
   m_PackedSprites:
   - {fileID: 21300000, guid: f0d720006ae6c9e468cc99a9f1713ba1, type: 3}
@@ -108,6 +111,7 @@ SpriteAtlas:
   - {fileID: 21300000, guid: 60f7a57556be87841a8cabc94054df28, type: 3}
   - {fileID: 21300000, guid: 7700e9e59e6f58e4598ea8f2e5a84cc1, type: 3}
   - {fileID: 21300000, guid: 5eb84bf51d351da428f95a1296f6a397, type: 3}
+  - {fileID: 21300000, guid: 51020b26cd901e8488f7d85904ef9460, type: 3}
   - {fileID: -3838475676277424314, guid: b8a1ee46b6ce11a4d8368beea7dd0051, type: 3}
   - {fileID: -7931138795965189215, guid: b8a1ee46b6ce11a4d8368beea7dd0051, type: 3}
   - {fileID: 7109555171503141768, guid: b8a1ee46b6ce11a4d8368beea7dd0051, type: 3}
@@ -814,6 +818,7 @@ SpriteAtlas:
   - {fileID: 21300000, guid: 730e572c78cf0244ca0db36bb8f3af7f, type: 3}
   - {fileID: 21300000, guid: 2a61f48c8f2dfed4da6f2f8e2485ee15, type: 3}
   - {fileID: 21300000, guid: 90499fac1706de44382ab07f7887e79e, type: 3}
+  - {fileID: 21300000, guid: 0be281dc0ff5adf45b0e89539618ee09, type: 3}
   - {fileID: 21300000, guid: b2eff0cde9f776947b747c1a4cc96406, type: 3}
   - {fileID: 21300000, guid: d1488fdd7509cda4f9b89da8bb3c5a68, type: 3}
   - {fileID: 21300000, guid: ffd3a07e9702a614284d1e5a4be9f532, type: 3}
@@ -942,6 +947,7 @@ SpriteAtlas:
   - Table
   - Stone
   - PineCone
+  - JackOLantern
   - Farmhouse1_33
   - Farmhouse1_23
   - Farmhouse1_22
@@ -1648,6 +1654,7 @@ SpriteAtlas:
   - Acorn
   - Chair
   - Collision Tile Diagonal
+  - Lamp
   - InventoryHighlight
   - PauseScreenSelectedTab
   - Stone2Seed
@@ -1723,5 +1730,6 @@ SpriteAtlas:
   - DugGround_0
   - DugGround_3
   - DugGround_2
+  m_RenderDataMap: {}
   m_Tag: Sprite Atlas
   m_IsVariant: 0

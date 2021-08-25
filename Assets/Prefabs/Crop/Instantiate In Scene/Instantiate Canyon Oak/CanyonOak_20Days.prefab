@@ -15,12 +15,6 @@ PrefabInstance:
         type: 3}
     - target: {fileID: 1074155111649613279, guid: c1d9b45d27f33a74e8e1c2fb4770b994,
         type: 3}
-      propertyPath: m_Sprite
-      value: 
-      objectReference: {fileID: 4789355601316357596, guid: d241c496741a12d4290e12ba81dd6724,
-        type: 3}
-    - target: {fileID: 1074155111649613279, guid: c1d9b45d27f33a74e8e1c2fb4770b994,
-        type: 3}
       propertyPath: m_Size.x
       value: 3
       objectReference: {fileID: 0}
@@ -31,6 +25,12 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 1074155111649613279, guid: c1d9b45d27f33a74e8e1c2fb4770b994,
         type: 3}
+      propertyPath: m_Sprite
+      value: 
+      objectReference: {fileID: 4789355601316357596, guid: d241c496741a12d4290e12ba81dd6724,
+        type: 3}
+    - target: {fileID: 1074155111649613279, guid: c1d9b45d27f33a74e8e1c2fb4770b994,
+        type: 3}
       propertyPath: m_WasSpriteAssigned
       value: 1
       objectReference: {fileID: 0}
@@ -38,6 +38,11 @@ PrefabInstance:
         type: 3}
       propertyPath: m_Name
       value: CanyonOak_20Days
+      objectReference: {fileID: 0}
+    - target: {fileID: 5736587406696505559, guid: c1d9b45d27f33a74e8e1c2fb4770b994,
+        type: 3}
+      propertyPath: m_RootOrder
+      value: 0
       objectReference: {fileID: 0}
     - target: {fileID: 5736587406696505559, guid: c1d9b45d27f33a74e8e1c2fb4770b994,
         type: 3}
@@ -56,6 +61,11 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 5736587406696505559, guid: c1d9b45d27f33a74e8e1c2fb4770b994,
         type: 3}
+      propertyPath: m_LocalRotation.w
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 5736587406696505559, guid: c1d9b45d27f33a74e8e1c2fb4770b994,
+        type: 3}
       propertyPath: m_LocalRotation.x
       value: 0
       objectReference: {fileID: 0}
@@ -67,16 +77,6 @@ PrefabInstance:
     - target: {fileID: 5736587406696505559, guid: c1d9b45d27f33a74e8e1c2fb4770b994,
         type: 3}
       propertyPath: m_LocalRotation.z
-      value: 0
-      objectReference: {fileID: 0}
-    - target: {fileID: 5736587406696505559, guid: c1d9b45d27f33a74e8e1c2fb4770b994,
-        type: 3}
-      propertyPath: m_LocalRotation.w
-      value: 1
-      objectReference: {fileID: 0}
-    - target: {fileID: 5736587406696505559, guid: c1d9b45d27f33a74e8e1c2fb4770b994,
-        type: 3}
-      propertyPath: m_RootOrder
       value: 0
       objectReference: {fileID: 0}
     - target: {fileID: 5736587406696505559, guid: c1d9b45d27f33a74e8e1c2fb4770b994,
